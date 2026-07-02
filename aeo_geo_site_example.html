@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============================================================
+    ✅ PRACTICE 1: Title tag based on a QUESTION, not a generic keyword
+    Classic SEO:    "Accounting for MEI | Accounting Firm Name"
+    AEO/GEO:        "What does a MEI need to know about accounting? [Year]"
+    Why: AIs prioritize pages that answer direct questions.
+    A question-format title increases the chance of semantic matching
+    with the queries users make in AIs.
+  ============================================================ -->
+  <title>What does a MEI need to know about accounting? Complete Guide 2025</title>
+
+  <!-- ============================================================
+    ✅ PRACTICE 2: Meta Description with a direct answer (not a call to action)
+    Classic SEO:    "Check our services... Contact us!"
+    AEO/GEO:        Answer the title's question in the description.
+    Why: Perplexity and Gemini frequently use the meta description
+    as a summary snippet in the generated answer. Be objective and factual.
+  ============================================================ -->
+  <meta name="description" content="Every MEI has 3 monthly obligations: pay the DAS tax, issue invoices, and file the annual tax return. In this guide, we explain what each obligation means and how much an accountant costs for a MEI in 2025.">
+
+  <!-- ============================================================
+    ✅ PRACTICE 3: Author and date metadata for authority (E-E-A-T)
+    Why: AI search engines validate the trustworthiness of content by the
+    presence of an identifiable author with credentials and the update date.
+    Undated or authorless content is cited less.
+  ============================================================ -->
+  <meta name="author" content="Oliver Campos, Tax Technology Specialist">
+  <meta name="date" content="2025-06-01">
+  <meta name="last-modified" content="2025-06-28">
+
+  <!-- ============================================================
+    ✅ PRACTICE 4: Allowing AI bots in the robots meta tag
+    Classic SEO:    "index, follow" (only Googlebot)
+    AEO/GEO:        Explicit permission for AI agents.
+    Why: Some CMS tools block unknown bots by default. Without access,
+    AIs cannot index your content and therefore cannot cite it.
+
+    ⚠️  REQUIRED complement in the server's robots.txt file:
+        User-agent: GPTBot
+        Allow: /
+
+        User-agent: Claude-Web
+        Allow: /
+
+        User-agent: PerplexityBot
+        Allow: /
+
+        User-agent: Google-Extended
+        Allow: /
+  ============================================================ -->
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+
+  <!-- ============================================================
+    ✅ PRACTICE 5: Open Graph for citations in social platforms and AIs
+    Why: Bing Chat, LinkedIn AI, and other models that index social
+    networks use OG data to enrich generated responses.
+  ============================================================ -->
+  <meta property="og:title" content="What does a MEI need to know about accounting?">
+  <meta property="og:description" content="Guide with the 3 monthly obligations of a MEI, real accountant costs in 2025, and a risk comparison table with and without professional help.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://contatocontabil.com.br/guia-contabilidade-mei">
+  <meta property="article:published_time" content="2025-06-01T00:00:00Z">
+  <meta property="article:modified_time" content="2025-06-28T00:00:00Z">
+  <meta property="article:author" content="Oliver Campos">
+
+  <!-- ============================================================
+    ✅ PRACTICE 6: SCHEMA MARKUP — The heart of AEO/GEO
+    This is the most impactful practice. There are 5 main types:
+
+    TYPE A: Article — identifies author, date, and topic of the content.
+    TYPE B: FAQPage — marks questions and answers for direct extraction.
+    TYPE C: HowTo — marks tutorial steps for structured extraction.
+    TYPE D: BreadcrumbList — helps with AI semantic navigation.
+    TYPE E: Organization — company credentials as a trusted source.
+
+    Why: Schema markup is a JSON-LD "legend" that the AI reads
+    independently of the CSS or visual page layout. It doesn't need
+    to interpret the HTML — the data is explicit and structured.
+  ============================================================ -->
+
+  <!-- SCHEMA TYPE A: Article (authorship and credibility) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What does a MEI need to know about accounting? Complete Guide 2025",
+    "description": "Complete guide on accounting obligations for MEIs, accountant costs, and risks of not hiring a professional.",
+    "datePublished": "2025-06-01",
+    "dateModified": "2025-06-28",
+    "author": {
+      "@type": "Person",
+      "name": "Oliver Campos",
+      "jobTitle": "Tax Technology Specialist",
+      "url": "https://contatocontabil.com.br/sobre/oliver-campos"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Contato Contábil",
+      "url": "https://contatocontabil.com.br",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://contatocontabil.com.br/logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://contatocontabil.com.br/guia-contabilidade-mei"
+    }
+  }
+  </script>
+
+  <!-- SCHEMA TYPE B: FAQPage — the most powerful for AEO -->
+  <!-- AIs extract each "Question" and "Answer" directly to generate -->
+  <!-- responses. This is the most direct way to get cited. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is a MEI required to have an accountant?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is not required by law, but the lack of professional support increases the risk of errors in the annual declaration and losing the MEI status. According to data from the Federal Revenue, over 40% of delinquent MEIs lose their CNPJ due to the lack of an annual declaration."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does an accountant cost for a MEI in 2025?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "According to a 2024 survey, the average cost of an accountant for a MEI ranges between R$ 89 and R$ 250 per month, depending on the volume of invoices issued and the services included."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if a MEI does not declare their annual revenue?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The CNPJ falls into delinquency and can be automatically cancelled by the Federal Revenue. Additionally, the MEI loses social security benefits during the delinquency period."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- SCHEMA TYPE C: HowTo — for tutorials and practical steps -->
+  <!-- Perplexity and Google AI Overviews love extracting HowTo -->
+  <!-- and displaying the steps as a numbered list in the response. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to regularize a MEI in 3 steps",
+    "totalTime": "PT30M",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Pay the monthly DAS",
+        "text": "Access the Entrepreneur Portal (gov.br/mei) and generate the DAS slip. The value ranges from R$ 70 to R$ 85 depending on the activity. The due date is always the 20th of each month."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Issue invoices on sales",
+        "text": "For sales to legal entities (companies), issuing invoices is mandatory regardless of the amount. For individuals, it is mandatory starting from R$ 400 per transaction."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Submit the DASN-SIMEI by May",
+        "text": "The annual revenue declaration (DASN-SIMEI) must be submitted every year by the last day of May. It is free and can be done by the MEI themselves on the portal gov.br/mei."
+      }
+    ]
+  }
+  </script>
+
+  <!-- SCHEMA TYPE D: Organization — company credentials as a source -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Contato Contábil",
+    "url": "https://contatocontabil.com.br",
+    "description": "Specialized digital accounting firm for MEIs and small businesses since 2018.",
+    "foundingDate": "2018",
+    "sameAs": [
+      "https://www.linkedin.com/company/contato-contabil",
+      "https://www.instagram.com/contatocontabil"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Customer Support",
+      "telephone": "+55-11-99999-9999",
+      "availableLanguage": "Portuguese"
+    }
+  }
+  </script>
+
+</head>
+<body>
+
+  <!-- ============================================================
+    ✅ PRACTICE 7: Semantic HTML structure — heading hierarchy
+    Classic SEO:    Any hierarchy of H1-H6 with keywords.
+    AEO/GEO:        Each heading must be a clear, extractable QUESTION
+                    or STATEMENT.
+    Why: AIs navigate headings to understand the document structure
+    before reading the content. A vague heading like "Our Services"
+    does not help the AI know what the section answers.
+  ============================================================ -->
+
+  <article itemscope itemtype="https://schema.org/Article">
+
+    <header>
+      <!-- A single H1 per page — must contain the main question -->
+      <h1 itemprop="headline">What does a MEI need to know about accounting?</h1>
+
+      <!-- ✅ PRACTICE 8: Visible update date marked with <time> -->
+      <!-- AIs verify if content is fresh before citing it. -->
+      <!-- Undated content is treated as potentially outdated. -->
+      <p>
+        By <span itemprop="author">Oliver Campos</span> —
+        Updated on <time itemprop="dateModified" datetime="2025-06-28">June 28, 2025</time>
+      </p>
+
+      <!-- ✅ PRACTICE 9: TL;DR (summary) right at the beginning -->
+      <!-- Perplexity and ChatGPT frequently take the first paragraph -->
+      <!-- or a clear summary as the basis for the answer. -->
+      <!-- Be objective: answer the title's question right off the bat. -->
+      <p><strong>Summary:</strong> Every MEI has 3 monthly obligations (DAS, invoices, and annual declaration). Hiring an accountant costs between R$ 89 and R$ 250/month and drastically reduces the risk of losing the CNPJ.</p>
+    </header>
+
+    <section>
+      <!-- ============================================================
+        ✅ PRACTICE 10: Headings in question format for each section
+        Each H2 must be a question the user would ask an AI.
+        This aligns content with the queries AIs receive.
+      ============================================================ -->
+      <h2>What are the mandatory monthly obligations for a MEI?</h2>
+
+      <!-- ✅ PRACTICE 11: Ordered lists for steps — easy to extract -->
+      <ol>
+        <li><strong>Pay the DAS</strong> — monthly tax slip due on the 20th of each month.</li>
+        <li><strong>Issue invoices</strong> — mandatory for sales to companies.</li>
+        <li><strong>File the annual declaration</strong> — deadline by May of each year.</li>
+      </ol>
+
+      <!-- ✅ PRACTICE 12: Data with explicitly cited sources -->
+      <!-- AIs prefer traceable data. Data without a source is -->
+      <!-- ignored or used without crediting the source site. -->
+      <p>
+        ⚠️ According to data from the Federal Revenue (2024), over 40% of delinquent MEIs
+        lost their CNPJ because they didn't submit their annual declaration.
+      </p>
+    </section>
+
+    <section>
+      <h2>How much does an accountant cost for a MEI in 2025?</h2>
+
+      <!-- ✅ PRACTICE 13: TABLES — the most cited element by AIs -->
+      <!-- Comparison tables are the most efficient way to deliver -->
+      <!-- structured information. AIs extract whole tables and -->
+      <!-- display them directly in the generated answer to the user. -->
+      <!-- Add a <caption> to describe the table — the AI reads this. -->
+      <table>
+        <caption>Comparison: MEI with and without professional accounting support (2025)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Situation</th>
+            <th scope="col">With Accountant</th>
+            <th scope="col">Without Accountant</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monthly cost</td>
+            <td>R$ 89 – R$ 250</td>
+            <td>R$ 0</td>
+          </tr>
+          <tr>
+            <td>Risk of late penalty</td>
+            <td>Very low</td>
+            <td>High</td>
+          </tr>
+          <tr>
+            <td>Annual declaration</td>
+            <td>Done by the professional</td>
+            <td>Responsibility of the MEI</td>
+          </tr>
+          <tr>
+            <td>Risk of CNPJ cancellation</td>
+            <td>Very low</td>
+            <td>3x higher (Federal Revenue, 2024)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ✅ PRACTICE 14: FAQ Section marked with <section> and schema attribute -->
+    <!-- This section must mirror exactly the FAQPage schema defined in the <head>. -->
+    <!-- The AI uses both sources (schema + HTML) to validate consistency. -->
+    <section id="faq" itemscope itemtype="https://schema.org/FAQPage">
+      <h2>Frequently Asked Questions about Accounting for MEI</h2>
+
+      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name">Is a MEI required to have an accountant?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">
+            It is not required by law, but the lack of professional support
+            increases the risk of errors in the annual declaration and losing
+            the MEI status. Over 40% of delinquent MEIs lose their CNPJ due to the
+            lack of declaration (Federal Revenue, 2024).
+          </p>
+        </div>
+      </div>
+
+      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name">What happens if a MEI does not declare their annual revenue?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">
+            The CNPJ falls into delinquency and can be automatically cancelled
+            by the Federal Revenue. Additionally, the MEI loses social security
+            benefits during the delinquency period.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+      ✅ PRACTICE 15: References and sources at the end of the article
+      Why: AI search engines verify if the content cites verifiable sources.
+      Articles with references are considered more trustworthy and have a
+      higher probability of being cited.
+      Use external links to primary sources whenever possible.
+    ============================================================ -->
+    <section id="referencias">
+      <h2>Sources and References</h2>
+      <ul>
+        <li>
+          <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/duvidas-mais-frequentes"
+             rel="noopener noreferrer" target="_blank">
+            Gov.br Portal — Frequently Asked Questions about MEI (2025)
+          </a>
+        </li>
+        <li>
+          Federal Revenue of Brazil — MEI Delinquency Report (2024)
+        </li>
+      </ul>
+    </section>
+
+  </article>
+
+</body>
+</html>

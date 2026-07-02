@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============================================================
+    ✅ PRÁTICA 1: Title tag baseado em PERGUNTA, não em palavra-chave genérica
+    SEO clássico:   "Contabilidade para MEI | Contato Contábil"
+    AEO/GEO:        "O que um MEI precisa saber sobre contabilidade? [Ano]"
+    Por quê: As IAs priorizam páginas que respondem perguntas diretas.
+    O título em formato de pergunta aumenta a chance de correspondência
+    semântica com as queries que os usuários fazem nas IAs.
+  ============================================================ -->
+  <title>O que um MEI precisa saber sobre contabilidade? Guia Completo 2025</title>
+
+  <!-- ============================================================
+    ✅ PRÁTICA 2: Meta Description com resposta direta (não com chamada de ação)
+    SEO clássico:   "Conheça nossos serviços... Entre em contato!"
+    AEO/GEO:        Responder a pergunta do título na descrição.
+    Por quê: O Perplexity e o Gemini frequentemente usam a meta description
+    como trecho de resumo na resposta gerada. Seja objetivo e factual.
+  ============================================================ -->
+  <meta name="description" content="Todo MEI tem 3 obrigações mensais: pagar o DAS, emitir nota fiscal e declarar o faturamento anual. Neste guia explicamos o que cada uma significa e quanto custa um contador para MEI em 2025.">
+
+  <!-- ============================================================
+    ✅ PRÁTICA 3: Metadados de autoria e data para autoridade (E-E-A-T)
+    Por quê: As IAs de busca validam a confiabilidade do conteúdo pela
+    presença de autor identificável com credenciais e pela data de atualização.
+    Conteúdo sem autor ou desatualizado é menos citado.
+  ============================================================ -->
+  <meta name="author" content="Oliver Campos, Especialista em Tecnologia Fiscal">
+  <meta name="date" content="2025-06-01">
+  <meta name="last-modified" content="2025-06-28">
+
+  <!-- ============================================================
+    ✅ PRÁTICA 4: Liberando os robôs das IAs no robots meta tag
+    SEO clássico:   "index, follow" (apenas Googlebot)
+    AEO/GEO:        Liberação explícita para os agentes das IAs.
+    Por quê: Algumas ferramentas de CMS bloqueiam bots desconhecidos por
+    padrão. Sem acesso, as IAs não indexam o conteúdo e não podem citá-lo.
+
+    ⚠️  Complemento OBRIGATÓRIO no arquivo robots.txt do servidor:
+        User-agent: GPTBot
+        Allow: /
+
+        User-agent: Claude-Web
+        Allow: /
+
+        User-agent: PerplexityBot
+        Allow: /
+
+        User-agent: Google-Extended
+        Allow: /
+  ============================================================ -->
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+
+  <!-- ============================================================
+    ✅ PRÁTICA 5: Open Graph para citações em plataformas sociais e IAs
+    Por quê: O Bing Chat, o LinkedIn AI e outros modelos que indexam
+    redes sociais usam os dados de OG para enriquecer as respostas.
+  ============================================================ -->
+  <meta property="og:title" content="O que um MEI precisa saber sobre contabilidade?">
+  <meta property="og:description" content="Guia com as 3 obrigações mensais do MEI, custos reais de contador em 2025 e tabela de riscos com e sem acompanhamento profissional.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://contatocontabil.com.br/guia-contabilidade-mei">
+  <meta property="article:published_time" content="2025-06-01T00:00:00Z">
+  <meta property="article:modified_time" content="2025-06-28T00:00:00Z">
+  <meta property="article:author" content="Oliver Campos">
+
+  <!-- ============================================================
+    ✅ PRÁTICA 6: SCHEMA MARKUP — O coração do AEO/GEO
+    Esta é a prática mais impactante. Existem 4 tipos principais:
+
+    TIPO A: Article — identifica o autor, data e assunto do conteúdo.
+    TIPO B: FAQPage — marca perguntas e respostas para extração direta.
+    TIPO C: HowTo — marca passos de tutoriais para extração estruturada.
+    TIPO D: BreadcrumbList — ajuda na navegação semântica da IA.
+    TIPO E: Organization — credenciais da empresa como fonte confiável.
+
+    Por quê: O schema markup é uma "legenda" em JSON-LD que a IA lê
+    independentemente do CSS ou do layout visual da página. Ela não
+    precisa interpretar o HTML — os dados estão explícitos e estruturados.
+  ============================================================ -->
+
+  <!-- SCHEMA TIPO A: Article (autoria e credibilidade) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "O que um MEI precisa saber sobre contabilidade? Guia Completo 2025",
+    "description": "Guia completo sobre obrigações contábeis do MEI, custos de contador e riscos de não contratar um profissional.",
+    "datePublished": "2025-06-01",
+    "dateModified": "2025-06-28",
+    "author": {
+      "@type": "Person",
+      "name": "Oliver Campos",
+      "jobTitle": "Especialista em Tecnologia Fiscal",
+      "url": "https://contatocontabil.com.br/sobre/oliver-campos"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Contato Contábil",
+      "url": "https://contatocontabil.com.br",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://contatocontabil.com.br/logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://contatocontabil.com.br/guia-contabilidade-mei"
+    }
+  }
+  </script>
+
+  <!-- SCHEMA TIPO B: FAQPage — o mais poderoso para AEO -->
+  <!-- As IAs extraem diretamente cada "Question" e "Answer" para gerar -->
+  <!-- respostas. Esta é a forma mais direta de ser citado. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "MEI é obrigado a ter contador?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é obrigado por lei, mas a ausência de acompanhamento profissional aumenta o risco de erros na declaração anual e perda do enquadramento como MEI. Segundo dados da Receita Federal, mais de 40% dos MEIs inadimplentes perdem o CNPJ por falta de declaração anual."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto custa um contador para MEI em 2025?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "De acordo com levantamento de 2024, o custo médio de um contador para MEI varia entre R$ 89 e R$ 250 por mês, dependendo do volume de notas fiscais emitidas e dos serviços incluídos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que acontece se o MEI não declarar o faturamento anual?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O CNPJ fica em situação de inadimplência e pode ser cancelado automaticamente pela Receita Federal. Além disso, o MEI perde os direitos previdenciários durante o período de inadimplência."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- SCHEMA TIPO C: HowTo — para tutoriais e passos práticos -->
+  <!-- O Perplexity e o Google AI Overviews adoram extrair HowTo -->
+  <!-- e exibir os steps como lista numerada na resposta. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Como regularizar um MEI em 3 passos",
+    "totalTime": "PT30M",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Pagar o DAS mensalmente",
+        "text": "Acesse o Portal do Empreendedor (gov.br/mei) e gere o boleto do DAS. O valor varia de R$ 70 a R$ 85 dependendo da atividade. O vencimento é sempre no dia 20 de cada mês."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Emitir nota fiscal nas vendas",
+        "text": "Para vendas a pessoas jurídicas (empresas), a emissão de nota fiscal é obrigatória independente do valor. Para pessoas físicas, é obrigatória a partir de R$ 400 por operação."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Entregar a DASN-SIMEI até maio",
+        "text": "A declaração anual de faturamento (DASN-SIMEI) deve ser entregue todo ano até o último dia de maio. Ela é gratuita e pode ser feita pelo próprio MEI no portal gov.br/mei."
+      }
+    ]
+  }
+  </script>
+
+  <!-- SCHEMA TIPO D: Organization — credencial da empresa como fonte -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Contato Contábil",
+    "url": "https://contatocontabil.com.br",
+    "description": "Empresa especializada em contabilidade digital para MEI e pequenas empresas desde 2018.",
+    "foundingDate": "2018",
+    "sameAs": [
+      "https://www.linkedin.com/company/contato-contabil",
+      "https://www.instagram.com/contatocontabil"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Atendimento ao Cliente",
+      "availableLanguage": "Portuguese"
+    }
+  }
+  </script>
+
+</head>
+<body>
+
+  <!-- ============================================================
+    ✅ PRÁTICA 7: Estrutura semântica do HTML — hierarquia de headings
+    SEO clássico:   Qualquer hierarquia de H1-H6 com palavras-chave.
+    AEO/GEO:        Cada heading deve ser uma PERGUNTA ou DECLARAÇÃO
+                    clara e extractável.
+    Por quê: As IAs navegam pelos headings para entender a estrutura
+    do documento antes de ler o conteúdo. Um heading vago como
+    "Nossos Serviços" não ajuda a IA a saber o que a seção responde.
+  ============================================================ -->
+
+  <article itemscope itemtype="https://schema.org/Article">
+
+    <header>
+      <!-- Um único H1 por página — deve conter a pergunta principal -->
+      <h1 itemprop="headline">O que um MEI precisa saber sobre contabilidade?</h1>
+
+      <!-- ✅ PRÁTICA 8: Data de atualização visível e marcada com <time> -->
+      <!-- As IAs verificam se o conteúdo é recente antes de citá-lo. -->
+      <!-- Conteúdo sem data é tratado como possivelmente desatualizado. -->
+      <p>
+        Por <span itemprop="author">Oliver Campos</span> —
+        Atualizado em <time itemprop="dateModified" datetime="2025-06-28">28 de junho de 2025</time>
+      </p>
+
+      <!-- ✅ PRÁTICA 9: TL;DR (resumo) logo no início -->
+      <!-- O Perplexity e o ChatGPT frequentemente pegam o primeiro -->
+      <!-- parágrafo ou um resumo claro como base da resposta. -->
+      <!-- Seja objetivo: responda a pergunta do título logo de cara. -->
+      <p><strong>Resumo:</strong> Todo MEI tem 3 obrigações mensais (DAS, nota fiscal e declaração anual). Contratar um contador custa entre R$ 89 e R$ 250/mês e reduz drasticamente o risco de perder o CNPJ.</p>
+    </header>
+
+    <section>
+      <!-- ============================================================
+        ✅ PRÁTICA 10: Headings em formato de pergunta para cada seção
+        Cada H2 deve ser uma pergunta que o usuário faria para uma IA.
+        Isso alinha o conteúdo com as queries que as IAs recebem.
+      ============================================================ -->
+      <h2>Quais são as obrigações mensais obrigatórias do MEI?</h2>
+
+      <!-- ✅ PRÁTICA 11: Listas ordenadas para passos — fáceis de extrair -->
+      <ol>
+        <li><strong>Pagar o DAS</strong> — boleto mensal com vencimento no dia 20.</li>
+        <li><strong>Emitir nota fiscal</strong> — obrigatório para vendas a empresas.</li>
+        <li><strong>Declarar o faturamento anual</strong> — prazo até maio de cada ano.</li>
+      </ol>
+
+      <!-- ✅ PRÁTICA 12: Dados com fonte citada explicitamente -->
+      <!-- As IAs preferem dados rastreáveis. Dados sem fonte são -->
+      <!-- ignorados ou usados sem crédito ao site de origem. -->
+      <p>
+        ⚠️ Segundo dados da Receita Federal (2024), mais de 40% dos MEIs
+        inadimplentes perderam o CNPJ por não entregarem a declaração anual.
+      </p>
+    </section>
+
+    <section>
+      <h2>Quanto custa um contador para MEI em 2025?</h2>
+
+      <!-- ✅ PRÁTICA 13: TABELAS — o elemento mais citado por IAs -->
+      <!-- Tabelas de comparação são a forma mais eficiente de entregar -->
+      <!-- informação estruturada. As IAs extraem tabelas inteiras e -->
+      <!-- as exibem diretamente na resposta gerada ao usuário. -->
+      <!-- Adicione <caption> para descrever a tabela — a IA lê isso. -->
+      <table>
+        <caption>Comparativo: MEI com e sem acompanhamento contábil profissional (2025)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Situação</th>
+            <th scope="col">Com Contador</th>
+            <th scope="col">Sem Contador</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Custo mensal</td>
+            <td>R$ 89 – R$ 250</td>
+            <td>R$ 0</td>
+          </tr>
+          <tr>
+            <td>Risco de multa por atraso</td>
+            <td>Muito baixo</td>
+            <td>Alto</td>
+          </tr>
+          <tr>
+            <td>Declaração anual</td>
+            <td>Feita pelo profissional</td>
+            <td>Responsabilidade do MEI</td>
+          </tr>
+          <tr>
+            <td>Risco de cancelamento do CNPJ</td>
+            <td>Muito baixo</td>
+            <td>3x maior (Receita Federal, 2024)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ✅ PRÁTICA 14: Seção de FAQ marcada com <section> e atributo de schema -->
+    <!-- Esta seção deve espelhar exatamente o FAQPage schema definido no <head>. -->
+    <!-- A IA usa as duas fontes (schema + HTML) para validar a consistência. -->
+    <section id="faq" itemscope itemtype="https://schema.org/FAQPage">
+      <h2>Perguntas Frequentes sobre Contabilidade para MEI</h2>
+
+      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name">MEI é obrigado a ter contador?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">
+            Não é obrigado por lei, mas a ausência de acompanhamento profissional
+            aumenta o risco de erros na declaração anual e perda do enquadramento
+            como MEI. Mais de 40% dos MEIs inadimplentes perdem o CNPJ por falta
+            de declaração (Receita Federal, 2024).
+          </p>
+        </div>
+      </div>
+
+      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name">O que acontece se o MEI não declarar o faturamento anual?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">
+            O CNPJ fica em situação de inadimplência e pode ser cancelado
+            automaticamente pela Receita Federal. Além disso, o MEI perde
+            os direitos previdenciários durante o período de inadimplência.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+      ✅ PRÁTICA 15: Referências e fontes ao final do artigo
+      Por quê: As IAs de busca verificam se o conteúdo cita fontes
+      verificáveis. Artigos com referências são considerados mais
+      confiáveis e têm maior probabilidade de serem citados.
+      Use links externos para fontes primárias sempre que possível.
+    ============================================================ -->
+    <section id="referencias">
+      <h2>Fontes e Referências</h2>
+      <ul>
+        <li>
+          <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/duvidas-mais-frequentes"
+             rel="noopener noreferrer" target="_blank">
+            Portal Gov.br — Dúvidas frequentes sobre MEI (2025)
+          </a>
+        </li>
+        <li>
+          Receita Federal do Brasil — Relatório de Inadimplência de MEI (2024)
+        </li>
+      </ul>
+    </section>
+
+  </article>
+
+</body>
+</html>
